@@ -1,0 +1,5 @@
+2026-12-04 19:36:54,052 - INFO - Démarrage de la plateforme de diagnostic
+2026-12-04 19:36:54,052 - INFO - Connexion du Router-01
+2026-12-04 19:36:54,052 - WARNING - L'utilisation du CPU a atteint 75%
+2026-12-04 19:36:54,052 - ERROR - Echec de connexion au Server-01
+2026-12-04 19:36:54,052 - INFO - Fin de la session de diagnostic

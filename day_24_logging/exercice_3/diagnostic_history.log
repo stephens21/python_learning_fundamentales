@@ -1,0 +1,6 @@
+2026-12-04 19:47:04,938 - INFO - Starting CPU diagnostic for Router-01
+2026-12-04 19:47:04,938 - INFO - Router-01 CPU usage is NORMAL at 45%
+2026-12-04 19:47:04,939 - INFO - Starting CPU diagnostic for Server-01
+2026-12-04 19:47:04,939 - WARNING - Server-01 CPU usage is WARNING at 75%
+2026-12-04 19:47:04,939 - INFO - Starting CPU diagnostic for PLC-01
+2026-12-04 19:47:04,939 - CRITICAL - PLC-01 CPU usage is CRITICAL at 95%

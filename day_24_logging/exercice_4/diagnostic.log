@@ -1,0 +1,16 @@
+2026-12-06 17:51:47,628 - INFO - Starting CPU diagnostic for Router-01
+2026-12-06 17:51:47,628 - INFO - Router-01 CPU usage is NORMAL at 45%
+2026-12-06 17:51:47,628 - INFO - Starting MEMORY diagnostic for 50
+2026-12-06 17:51:47,628 - INFO - Router-01 Memory usage is NORMAL at 50%
+2026-12-06 17:51:47,628 - INFO - Starting CPU diagnostic for Server-01
+2026-12-06 17:51:47,628 - CRITICAL - Server-01 CPU usage is CRITICAL at 95%
+2026-12-06 17:51:47,628 - INFO - Starting MEMORY diagnostic for 92
+2026-12-06 17:51:47,628 - CRITICAL - Server-01 Memory usage is CRITICAL at 92%
+2026-12-06 17:51:47,629 - INFO - Starting CPU diagnostic for PLC-01
+2026-12-06 17:51:47,629 - WARNING - PLC-01 CPU usage is WARNING at 75%
+2026-12-06 17:51:47,629 - INFO - Starting MEMORY diagnostic for 80
+2026-12-06 17:51:47,629 - WARNING - PLC-01 Memory usage is WARNING at 80%
+2026-12-06 17:59:32,533 - INFO - Running diagnostic on Router-01...
+2026-12-06 18:02:27,559 - INFO - Running diagnostic on Router-01...
+2026-12-06 18:05:31,966 - INFO - Running diagnostic on Router-01...
+2026-12-06 18:07:08,579 - INFO - Running diagnostic on Router-01...
